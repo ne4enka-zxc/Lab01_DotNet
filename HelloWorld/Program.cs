@@ -29,8 +29,8 @@
 // Console.WriteLine(x / y);
 // Console.WriteLine(x % y);
 // string firstName = "Иван";
-// string lastName = "Иванов";
-// string group = "ИСП-244";
+// string lastName = "Полонский";
+// string group = "ИСП-241";
 // int birthYear = 2007;
 // double gpa = 4.5;
 // bool hasScholarship = true;
